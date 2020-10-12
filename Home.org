@@ -1,0 +1,39 @@
+My list of buffers to match against as popups. I use =evil= and =ivy=, modify appropriately.
+
+#+BEGIN_SRC emacs-lisp
+  (setq popup-buffers-reference-buffers '("^\\*Warnings\\*"
+                                          "^\\*Compile-Log\\*"
+                                          "^\\*Messages\\*"
+                                          "^\\*Backtrace\\*"
+                                          "^\\*evil-registers\\*"
+                                          "^\\*Apropos"
+                                          "^Calc:"
+                                          "^\\*ielm\\*"
+                                          "^\\*TeX Help\\*"
+                                          "\\*Shell Command Output\\*"
+                                          "\\*Async Shell Command\\*"
+                                          "\\*Completions\\*"
+                                          "[Oo]utput\\*"
+                                          helpful-mode
+                                          help-mode
+                                          matlab-shell-help-mode
+                                          pydoc-mode
+                                          TeX-special-mode
+                                          matlab-shell-mode
+                                          eshell-mode
+                                          geiser-repl-mode
+                                          shell-mode
+                                          inferior-python-mode
+                                          occur-mode
+                                          grep-mode
+                                          xref--xref-buffer-mode
+                                          ivy-occur-grep-mode
+                                          ivy-occur-mode
+                                          locate-mode
+                                          Man-mode
+                                          Info-mode
+                                          woman-mode
+                                          Custom-mode
+                                          compilation-mode
+                                          messages-mode))
+  #+END_SRC
